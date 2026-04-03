@@ -1,6 +1,11 @@
-name = "openclaw1"
+name = "openclaw"
 main = "dist/index.js"
 compatibility_date = "2026-04-02"
+compatibility_flags = [ "nodejs_compat" ] # تفعيل النخاع الشوكي للبرمجة
 
 [vars]
-# هنا سنضع مفاتيح الـ API لاحقاً
+IMPERIAL_HUB = "https://openclaw1.thedarkgalaxy.workers.dev"
+
+[[kv_namespaces]]
+binding = "IMPERIAL_KV"
+id = "يتم_وضعه_من_لوحة_تحكم_كلاود_فلير"
