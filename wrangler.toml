@@ -1,0 +1,6 @@
+name = "openclaw1"
+main = "dist/index.js"
+compatibility_date = "2026-04-02"
+
+[vars]
+# هنا سنضع مفاتيح الـ API لاحقاً
